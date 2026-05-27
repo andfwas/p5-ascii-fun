@@ -1,0 +1,33 @@
+body {
+  background-color: rgb(7, 20, 7);
+  color: rgb(55, 185, 55);
+  font-weight: bolder;
+  text-shadow: 0.05em 0.05em 0.1em rgb(67, 73, 67),
+  -0.05em -0.05em 0.1em rgb(57, 85, 57),
+  -0.05em 0.05em 0.1em rgb(133, 199, 133),
+  0.05em -0.05em 0.1em rgb(93, 121, 93);
+  font-family: consolas;
+  font-size: 0.9em;
+  line-height: 0.9em;
+  letter-spacing: 0.7em;
+  overflow: hidden;
+}
+
+.ascii-div {
+  width: fit-content;
+  margin: auto;
+  margin-top: 3em;
+  padding: 1em 0.5em 1em 1em;
+  border-radius: 2em;
+  box-shadow: inset;
+  box-shadow:
+    -0.5px -0.5px 4px rgb(177, 175, 175),
+    -0.5px 0.5px 4px rgb(177, 175, 175),
+    0.5px -0.5px 4px rgb(177, 175, 175),
+    0.5px 0.5px 4px rgb(177, 175, 175),
+    -5px -5px 8px rgb(9, 9, 85),
+    -5px 5px 8px rgb(9, 9, 85),
+    5px -5px 8px rgb(9, 9, 85),
+    5px 5px 8px rgb(9, 9, 85);
+  background: radial-gradient(rgb(7, 20, 7) 60%, rgb(37, 53, 37) 97%);;
+}
